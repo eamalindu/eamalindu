@@ -209,7 +209,8 @@ Want to see more? Take a stroll through [all my repositories](https://github.com
 
 <div align="center">
 
-**Let's build something useful together!** ✨  
+**Let's build something useful together!** ✨
+
 [Say hello on LinkedIn](https://www.linkedin.com/in/eamalindu)
 
 </div>
