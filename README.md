@@ -1,10 +1,14 @@
 <div align="center">
 
-# Hi, I'm Malindu 👋
+# Hey, I'm Malindu 👋
 
 **Backend Engineer · IT Professional · Applied AI Builder**
 
 *Sri Lanka 🇱🇰 · Assistant Manager IT @ Metropolitan College*
+
+### Turning real-world problems into systems that work ✨
+
+I build dependable backends, connect the dots between systems, and give AI a practical job to do.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eamalindu)
 [![GitHub followers](https://img.shields.io/github/followers/eamalindu?style=for-the-badge&logo=github&logoColor=white&color=181717)](https://github.com/eamalindu)
@@ -14,22 +18,24 @@
 
 ---
 
-## 🧑‍💻 About Me
+## 🧑‍💻 The human behind the code
 
 Backend engineer and IT professional based in Sri Lanka. I currently serve as **Assistant Manager IT at Metropolitan College**, where I design, build, and maintain the institution's AI-powered WhatsApp chatbot and its suite of internal management systems.
 
 My work sits at the intersection of **enterprise systems**, **security engineering**, and **applied AI**. I don't just plug in AI as a feature — I architect hybrid pipelines that blend predefined business logic with LLM responses to make them production-reliable and cost-efficient.
 
+**My favourite kind of challenge?** Taking a messy workflow and turning it into something people actually enjoy using. 🚀
+
 ```text
-🏢  Enterprise Systems    ████████████████████   Production-grade management platforms
-🤖  Applied AI            ████████████████░░░░   Hybrid rule/LLM architectures
-🔐  Security Engineering  ███████████████░░░░░   TOTP · RBAC · Audit logging
-🔗  System Integration    ████████████░░░░░░░░   Multi-system data synchronisation
+🏢  Enterprise systems  →  Management platforms built for everyday work
+🤖  Applied AI          →  Hybrid rule + LLM architectures
+🔐  Security            →  TOTP · RBAC · audit logging
+🔗  Integration         →  Connecting systems and keeping data in sync
 ```
 
 ---
 
-## 🚀 What I Build
+## 🚀 What I love to build
 
 <table>
   <tr>
@@ -56,18 +62,20 @@ My work sits at the intersection of **enterprise systems**, **security engineeri
 
 ---
 
-## 🛠️ Skills & Tech Stack
+## 🛠️ My developer toolkit
+
+From the backend engine to the finishing touches, these are the tools I reach for:
 
 <div align="center">
 
 | Layer | Technologies |
 |:---:|:---|
-| **Backend** | Java 17, Spring Boot 3, PHP 8 |
+| **Backend** | Java 17, Spring Boot 3, PHP 8, Node.js, Express |
 | **Frontend** | JavaScript, Bootstrap 5, jQuery, Thymeleaf |
 | **AI / Integrations** | Google Gemini API, WhatsApp Business API |
 | **Database** | MySQL 8, Spring Data JPA, PDO |
-| **Security** | Spring Security, TOTP, RBAC, PHPMailer |
-| **Deployment** | Apache, cPanel, Cloudflare |
+| **Security** | Spring Security, TOTP, RBAC, audit logging |
+| **Tools / Deployment** | Git, IntelliJ IDEA, Apache, cPanel, Cloudflare, PHPMailer |
 
 </div>
 
@@ -99,7 +107,9 @@ My work sits at the intersection of **enterprise systems**, **security engineeri
 
 ---
 
-## 🏆 Top Projects
+## 🏆 Featured projects
+
+**Big systems, smart assistants, and a little frontend fun.** Here's a look at some of the things I've built:
 
 <table>
   <tr>
@@ -136,7 +146,7 @@ My work sits at the intersection of **enterprise systems**, **security engineeri
       <strong>Highlights:</strong> PDO prepared statements · RBAC auth · IP-based audit logging · PHPMailer notifications
     </td>
     <td valign="top" width="50%">
-      <h3><a href="https://github.com/eamalindu/Lecturer_Search_Tool/">🔐 Lecturer Search Tool</a></h3>
+      <h3>🔐 Lecturer Search Tool</h3>
       <img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" />
       <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" />
       <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white" />
@@ -148,7 +158,7 @@ My work sits at the intersection of **enterprise systems**, **security engineeri
   </tr>
   <tr>
     <td valign="top" colspan="2">
-      <h3><a href="https://github.com/eamalindu/whatsapp-claude-bot">🤖 WhatsApp AI Chatbot</a></h3>
+      <h3>🤖 WhatsApp AI Chatbot</h3>
       <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" />
       <img src="https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white" />
       <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat&logo=google&logoColor=white" />
@@ -158,11 +168,27 @@ My work sits at the intersection of **enterprise systems**, **security engineeri
       <strong>Highlights:</strong> WhatsApp Business API · Gemini AI · Stale message filtering · Webhook verification
     </td>
   </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <h3><a href="https://github.com/eamalindu/ESOFT-AI-Assistance">💬 ESOFT AI Assistance</a></h3>
+      An AI-driven web assistant that uses the Google Gemini API to provide intelligent, context-aware support.
+      <br><br>
+      <strong>Highlights:</strong> Spring Boot · Gemini API · Applied AI
+    </td>
+    <td valign="top" width="50%">
+      <h3><a href="https://github.com/eamalindu/Custom-Modal-Alerts">🎨 Custom Modal Alerts</a></h3>
+      A reusable side project for adding modern modal alerts with animated GIFs to web pages.
+      <br><br>
+      <strong>Highlights:</strong> Bootstrap 5 · Reusable UI · Animated alerts
+    </td>
+  </tr>
 </table>
+
+Want to see more? Take a stroll through [all my repositories](https://github.com/eamalindu?tab=repositories). 👀
 
 ---
 
-## 📊 GitHub Stats
+## 📊 A little GitHub activity
 
 <div align="center">
  <img src="https://github-readme-stats.shion.dev/api?username=eamalindu&theme=dark&hide_border=true&include_all_commits=true&count_private=true" height="160" alt="GitHub stats" />
@@ -175,6 +201,15 @@ My work sits at the intersection of **enterprise systems**, **security engineeri
 
 ---
 
+## 🐍 Watch my contributions get snacked on
+
 <div align="center">
   <img src="https://raw.githubusercontent.com/eamalindu/eamalindu/output/snake.svg" alt="Snake animation" />
+</div>
+
+<div align="center">
+
+**Let's build something useful together!** ✨  
+[Say hello on LinkedIn](https://www.linkedin.com/in/eamalindu)
+
 </div>
