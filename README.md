@@ -120,38 +120,43 @@ flowchart LR
 <table>
   <tr>
     <td valign="top" width="50%">
-      <h3><a href="https://github.com/eamalindu/ims">📋 Inquiry Management System</a></h3>
+      <h3>📋 Inquiry Management System</h3>
       <i>No inquiry left behind.</i><br><br>
       Inquiries, automated follow-ups and performance reports for a higher education institute, synced live with RMS.<br><br>
-      <code>Spring Boot</code> <code>MySQL</code> <code>jQuery</code> <code>Spring Security</code>
+      <code>Spring Boot</code> <code>MySQL</code> <code>jQuery</code> <code>Spring Security</code><br><br>
+      <a href="https://github.com/eamalindu/ims">View repo →</a>
     </td>
     <td valign="top" width="50%">
-      <h3><a href="https://github.com/eamalindu/rms">🎓 Registration Management System</a></h3>
+      <h3>🎓 Registration Management System</h3>
       <i>From "I'm interested" to enrolled.</i><br><br>
       Registration, batches, installments, attendance and academic performance for STEAM Higher Education Institute.<br><br>
-      <code>Spring Boot</code> <code>JPA</code> <code>MySQL</code> <code>Excel reports</code>
+      <code>Spring Boot</code> <code>JPA</code> <code>MySQL</code> <code>Excel reports</code><br><br>
+      <a href="https://github.com/eamalindu/rms">View repo →</a>
     </td>
   </tr>
   <tr>
     <td valign="top" width="50%">
-      <h3><a href="https://github.com/eamalindu/EMC-Attendance-System">🕐 EMC Attendance System</a></h3>
+      <h3>🕐 EMC Attendance System</h3>
       <i>"I was there, I promise" now has receipts.</i><br><br>
       Production staff and student attendance for EMC Nittambuwa, with IP audit logging and email alerts.<br><br>
-      <code>PHP</code> <code>MySQL</code> <code>Bootstrap</code> <code>PHPMailer</code>
+      <code>PHP</code> <code>MySQL</code> <code>Bootstrap</code> <code>PHPMailer</code><br><br>
+      <a href="https://github.com/eamalindu/EMC-Attendance-System">View repo →</a>
     </td>
     <td valign="top" width="50%">
-      <h3><a href="https://github.com/eamalindu/Lecturer_Search_Tool/">🔐 Lecturer Search Tool</a></h3>
+      <h3>🔐 Lecturer Search Tool</h3>
       <i>Find the lecturer. Lock out everyone else.</i><br><br>
       Staff management with TOTP 2FA, three-tier RBAC, PDF handling and a REST API.<br><br>
-      <code>PHP</code> <code>MySQL</code> <code>Google Authenticator</code>
+      <code>PHP</code> <code>MySQL</code> <code>Google Authenticator</code><br><br>
+      <a href="https://github.com/eamalindu/Lecturer_Search_Tool/">View repo →</a>
     </td>
   </tr>
   <tr>
     <td valign="top" colspan="2">
-      <h3><a href="https://github.com/eamalindu/whatsapp-claude-bot">🤖 WhatsApp AI Chatbot</a></h3>
+      <h3>🤖 WhatsApp AI Chatbot</h3>
       <i>Replies faster than I do.</i><br><br>
       Production chatbot for Metropolitan College. Known questions get instant predefined answers, and the rest go to Gemini 2.5 Flash. Includes webhook verification and stale message filtering.<br><br>
-      <code>Node.js</code> <code>Express</code> <code>Gemini</code> <code>WhatsApp Business API</code>
+      <code>Node.js</code> <code>Express</code> <code>Gemini</code> <code>WhatsApp Business API</code><br><br>
+      <a href="https://github.com/eamalindu/whatsapp-claude-bot">View repo →</a>
     </td>
   </tr>
 </table>
